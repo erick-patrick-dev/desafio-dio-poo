@@ -12,8 +12,8 @@
 ### Devs
 
 * Nomes: String
-* Mentorias
-* Atividades
+* conteudosInscritos: Set
+* conteudosConcluidos: Set
 * Inscrever no bootcamp (Método)
 * Progredir (Método)
 * Calcular Total XP (Método)
